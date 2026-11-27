@@ -43,11 +43,12 @@
     .hero{
         h2{
             font-size: var(--title-size);
-            max-width: 540px;
+            max-width: 540px !important;
         }
         p{
-            max-width: 524px;
+            max-width: 524px !important;
             margin-bottom: 36px ;
+            
         }
     }
 }
@@ -149,20 +150,21 @@
     max-width: 189px;
 }
 .footer-copy {
-    margin-top: 110px;
+    padding-top: 110px;
+    padding-bottom: 18px !important;
 }
 @media screen and (max-width:992px) {
     .respons-content{
-        max-width: 380px;
+        max-width: 380px !important;
     }
     .header{ 
         .hero{
             h2{
-                max-width: 378px;
+                max-width: 378px !important;
                 font-size: 40px;
             }
             p{
-                max-width: 378px;
+                max-width: 378px !important;
                 margin-bottom: 24px !important;
             }
         }
@@ -235,9 +237,6 @@
         h1{
             font-size: 32px;
             padding-bottom: 16px;
-        }
-        p{
-            font-size: 12px !important;
         }
     }
 }

@@ -1,0 +1,243 @@
+:root{
+    --color:rgba(39, 45, 56, 1);
+    --line-height:27.5px;
+    --text-size:18px;
+    --title-size:64px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+.glow{
+    width: 679px;
+    height: 679px;
+    filter: blur(150px);
+}
+.side-glow {
+    right: -438px;
+    background: rgba(142, 173, 213, 0.3);
+}
+.hero-glow {
+    background: rgba(142, 173, 213, 0.24);
+}
+.content{
+    max-width: 1065px;
+    margin-bottom: 136px !important;
+}
+.text-Body{
+    line-height:var(--line-height);
+    font-size: var(--text-size);
+    color: var(--color);
+}
+.btn-hero {
+    background-color: #8EADD5;
+    padding: 10px 31px;
+}
+.header{
+    margin-bottom: 157px ;
+    .nav1{
+        margin-bottom: 97px;
+    }
+    .hero{
+        h2{
+            font-size: var(--title-size);
+            max-width: 540px;
+        }
+        p{
+            max-width: 524px;
+            margin-bottom: 36px ;
+        }
+    }
+}
+/* first-section  */
+.companies-section{
+    margin-bottom: 136px;
+}
+.container-logo{
+    max-width: 915px !important;
+}
+/* second section  */
+.branding-section{
+    h1{
+        font-size: 48px;
+        max-width:435.6px;
+    }
+    p{
+        line-height: var(--line-height);
+        max-width: 392.22px;
+    }
+}
+/* third section  */
+.custome-section{
+    h1{
+        max-width:435px;
+        font-size: 48px;
+        margin-bottom: 25px ;
+    }
+    p{
+        line-height:var(--line-height);
+        max-width:392px;
+    }
+}
+/* forth section  */
+.testimonieal{
+    h1{
+        max-width: 435.68px;
+        font-size: 48px;
+        padding-bottom: 39px;
+    }
+}
+.edit{
+    padding-top: 32px;
+    border-radius: 20px;
+    h6{
+        padding-bottom: 27px;
+    }
+    p{
+        font-size: 14px !important;
+        line-height: 130%;
+        max-width: 281px;
+        padding-bottom: 32px ;
+    }
+}
+.carousel-indicators [data-bs-target] {
+    width: 16px !important;
+    height: 16px !important;
+    border-color: rgb(142, 173, 213) !important;
+}
+.carousel-indicators .active {
+    width: 24px !important;
+    height: 24px !important;
+    background: rgba(142, 173, 213, 1) !important;
+}
+.carosel-badding{
+    padding-bottom: 40px;
+}
+/* fifth section  */
+.contact-section{
+    border-radius: 20px;
+    img{
+        padding-left: 70px;
+    }
+    h1{
+        font-size: 48px;
+        max-width: 361px;
+    }
+    p{
+        line-height:var(--line-height);
+        max-width: 360px;
+        margin-bottom: 32px ;
+    }
+    .padding-content{
+        padding-right: 90px;
+    }
+}
+/* footer section  */
+.site-footer {
+    padding-top: 105px;
+    max-width: 1078px !important;
+}
+.footer-title1 {
+    margin-bottom: 40px;
+}
+.footer-title2 {
+    margin-bottom: 32px;
+}
+.p-size{
+    max-width: 189px;
+}
+.footer-copy {
+    margin-top: 110px;
+}
+@media screen and (max-width:992px) {
+    .respons-content{
+        max-width: 380px;
+    }
+    .header{ 
+        .hero{
+            h2{
+                max-width: 378px;
+                font-size: 40px;
+            }
+            p{
+                max-width: 378px;
+                margin-bottom: 24px !important;
+            }
+        }
+        .btn-hero{
+            margin-bottom: 48px;
+        }
+    }
+    /* first-section  */
+    .companies-section{
+        margin-bottom: 88px;
+    }
+     /* secont section  */
+    .arrow-icon {
+        transform: rotate(90deg);
+    }
+    .branding-section{
+        margin-bottom: 120px;
+        h1{
+            font-size: 32px;
+        }
+        p{
+            font-size: 14px;
+        }
+    }
+    /* third section  */
+    .custome-section{
+        margin-bottom: 120px;
+        h1{
+            font-size: 32px;
+        }
+        p{
+            font-size: 14px;
+            margin-bottom:32px !important;
+        }
+    }    
+    /* fifth section  */
+    .contact-section{
+        max-width: 379px;
+        margin-bottom: 128px;
+        h1{
+            padding-top: 56px !important;
+            font-size: 32px;
+            max-width: 309px;
+        }
+        p{
+            max-width: 309px;
+        }
+        .padding-content{
+            padding-right: 0px;
+            padding-bottom: 48px;
+        }
+    }
+    /* footer section  */
+    .footer-title1 {
+        margin-bottom: 34px;
+    }
+    .footer-copy {
+        margin-top: 92px;
+    }
+}
+/* forth section  */
+@media screen and (max-width: 767px) {
+    .glow{
+        width: 449px;
+        height: 449px;
+    }
+    .testimonieal{
+        margin-bottom: 120px;
+        max-width: 380px;
+        h1{
+            font-size: 32px;
+            padding-bottom: 16px;
+        }
+        p{
+            font-size: 12px !important;
+        }
+    }
+}

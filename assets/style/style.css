@@ -36,7 +36,7 @@
     padding: 10px 31px;
 }
 .header{
-    margin-bottom: 157px ;
+    margin-bottom: 157px !important ;
     .nav1{
         margin-bottom: 97px;
     }
@@ -85,9 +85,9 @@
 /* forth section  */
 .testimonieal{
     h1{
-        max-width: 435.68px;
-        font-size: 48px;
-        padding-bottom: 39px;
+        max-width: 435.68px !important;
+        font-size: 48px !important;
+        padding-bottom: 39px !important;
     }
 }
 .edit{
@@ -124,11 +124,11 @@
     }
     h1{
         font-size: 48px;
-        max-width: 361px;
+        max-width: 361px !important;
     }
     p{
         line-height:var(--line-height);
-        max-width: 360px;
+        max-width: 360px !important;
         margin-bottom: 32px ;
     }
     .padding-content{
@@ -202,15 +202,15 @@
     }    
     /* fifth section  */
     .contact-section{
-        max-width: 379px;
-        margin-bottom: 128px;
+        max-width: 379px !important;
+        margin-bottom: 128px !important;
         h1{
             padding-top: 56px !important;
             font-size: 32px;
-            max-width: 309px;
+            max-width: 309px !important;
         }
         p{
-            max-width: 309px;
+            max-width: 309px !important;
         }
         .padding-content{
             padding-right: 0px;
@@ -232,11 +232,11 @@
         height: 449px;
     }
     .testimonieal{
-        margin-bottom: 120px;
-        max-width: 380px;
+        margin-bottom: 120px !important;
+        max-width: 380px !important;
         h1{
-            font-size: 32px;
-            padding-bottom: 16px;
+            font-size: 32px !important;
+            padding-bottom: 16px !important;
         }
     }
 }
